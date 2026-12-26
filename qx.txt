@@ -1,0 +1,9 @@
+# Free Proxy List for Quantumult X
+# Updated: 2026-12-26 13:09 UTC
+# Validated: 3 nodes (2 probes × 3 samples)
+# Gates: <800ms median | <400ms jitter | >=15KB/s
+# Strategy: per-source top 17 from 3 sources
+
+HTTP-1[34ms] = http, 43.110.71.225, 3128
+HTTP-2[75ms] = http, 134.199.192.3, 3128
+HTTP-3[100ms] = http, 184.70.113.34, 3128
